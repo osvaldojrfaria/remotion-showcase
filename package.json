@@ -8,12 +8,20 @@
   "scripts": {
     "studio": "remotion studio",
     "typecheck": "tsc --noEmit",
-    "render": "node scripts/render.mjs"
+    "lint": "eslint src",
+    "format": "prettier --write src scripts",
+    "format:check": "prettier --check src scripts",
+    "render": "node scripts/render.mjs",
+    "narrate": "node scripts/narrate.mjs",
+    "transcribe": "node scripts/transcribe.mjs"
   },
   "dependencies": {
     "@remotion/bundler": "4.0.548",
+    "@remotion/captions": "4.0.548",
     "@remotion/cli": "4.0.548",
     "@remotion/google-fonts": "4.0.548",
+    "@remotion/install-whisper-cpp": "4.0.548",
+    "@remotion/media-utils": "4.0.548",
     "@remotion/renderer": "4.0.548",
     "@remotion/transitions": "4.0.548",
     "@remotion/zod-types": "4.0.548",
@@ -23,7 +31,10 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.548",
     "@types/react": "19.3.3",
-    "typescript": "7.0.2"
+    "eslint": "10.13.0",
+    "prettier": "3.9.10",
+    "typescript": "6.0.3"
   }
 }

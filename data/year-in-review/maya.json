@@ -1,3 +1,27 @@
-{"name": "Maya", "year": 2026, "totalKm": 1284, "runs": 156, "hours": 118,
- "monthlyKm": [72, 80, 95, 104, 118, 96, 88, 110, 124, 162, 131, 104],
- "longestRunKm": 32.4, "fastestPace": "4:52", "topPercent": 5, "accent": "#C6F432"}
+{
+  "name": "Maya",
+  "year": 2026,
+  "totalKm": 1284,
+  "runs": 156,
+  "hours": 118,
+  "monthlyKm": [
+    72,
+    80,
+    95,
+    104,
+    118,
+    96,
+    88,
+    110,
+    124,
+    162,
+    131,
+    104
+  ],
+  "longestRunKm": 32.4,
+  "fastestPace": "4:52",
+  "topPercent": 5,
+  "accent": "#C6F432",
+  "music": "alexzavesa-sport-energy-electro-51-636657.mp3",
+  "musicStart": 0
+}

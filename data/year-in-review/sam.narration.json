@@ -1,0 +1,314 @@
+{
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "credit": "Voice: elevenlabs.io",
+  "scenes": [
+    {
+      "text": "Hey Sam! Let's look back at your 2026 in running.",
+      "file": "narration/sam/intro.mp3",
+      "duration": 3.297,
+      "words": [
+        {
+          "text": "Hey",
+          "start": 0,
+          "end": 0.197
+        },
+        {
+          "text": "Sam!",
+          "start": 0.267,
+          "end": 0.697
+        },
+        {
+          "text": "Let's",
+          "start": 0.975,
+          "end": 1.184
+        },
+        {
+          "text": "look",
+          "start": 1.207,
+          "end": 1.358
+        },
+        {
+          "text": "back",
+          "start": 1.405,
+          "end": 1.567
+        },
+        {
+          "text": "at",
+          "start": 1.614,
+          "end": 1.66
+        },
+        {
+          "text": "your",
+          "start": 1.695,
+          "end": 1.811
+        },
+        {
+          "text": "2026",
+          "start": 1.869,
+          "end": 2.566
+        },
+        {
+          "text": "in",
+          "start": 2.635,
+          "end": 2.705
+        },
+        {
+          "text": "running.",
+          "start": 2.763,
+          "end": 3.297
+        }
+      ]
+    },
+    {
+      "text": "You ran 1,532 kilometers, in 172 runs.",
+      "file": "narration/sam/distance.mp3",
+      "duration": 4.087,
+      "words": [
+        {
+          "text": "You",
+          "start": 0,
+          "end": 0.163
+        },
+        {
+          "text": "ran",
+          "start": 0.244,
+          "end": 0.418
+        },
+        {
+          "text": "1,532",
+          "start": 0.511,
+          "end": 1.637
+        },
+        {
+          "text": "kilometers,",
+          "start": 1.695,
+          "end": 2.334
+        },
+        {
+          "text": "in",
+          "start": 2.485,
+          "end": 2.601
+        },
+        {
+          "text": "172",
+          "start": 2.717,
+          "end": 3.495
+        },
+        {
+          "text": "runs.",
+          "start": 3.564,
+          "end": 4.087
+        }
+      ]
+    },
+    {
+      "text": "Your strongest month was August, with 186 kilometers.",
+      "file": "narration/sam/months.mp3",
+      "duration": 4.04,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0,
+          "end": 0.209
+        },
+        {
+          "text": "strongest",
+          "start": 0.267,
+          "end": 0.743
+        },
+        {
+          "text": "month",
+          "start": 0.801,
+          "end": 1.01
+        },
+        {
+          "text": "was",
+          "start": 1.045,
+          "end": 1.161
+        },
+        {
+          "text": "August,",
+          "start": 1.242,
+          "end": 1.718
+        },
+        {
+          "text": "with",
+          "start": 1.927,
+          "end": 2.09
+        },
+        {
+          "text": "186",
+          "start": 2.206,
+          "end": 3.158
+        },
+        {
+          "text": "kilometers.",
+          "start": 3.228,
+          "end": 4.04
+        }
+      ]
+    },
+    {
+      "text": "Longest run: 30.5 kilometers. Fastest pace: 4 minutes 45 seconds per kilometer.",
+      "file": "narration/sam/records.mp3",
+      "duration": 6.873,
+      "words": [
+        {
+          "text": "Longest",
+          "start": 0,
+          "end": 0.476
+        },
+        {
+          "text": "run:",
+          "start": 0.546,
+          "end": 0.906
+        },
+        {
+          "text": "30.5",
+          "start": 1.231,
+          "end": 2.043
+        },
+        {
+          "text": "kilometers.",
+          "start": 2.101,
+          "end": 2.81
+        },
+        {
+          "text": "Fastest",
+          "start": 3.193,
+          "end": 3.669
+        },
+        {
+          "text": "pace:",
+          "start": 3.727,
+          "end": 4.18
+        },
+        {
+          "text": "4",
+          "start": 4.458,
+          "end": 4.667
+        },
+        {
+          "text": "minutes",
+          "start": 4.725,
+          "end": 4.981
+        },
+        {
+          "text": "45",
+          "start": 5.039,
+          "end": 5.492
+        },
+        {
+          "text": "seconds",
+          "start": 5.573,
+          "end": 5.898
+        },
+        {
+          "text": "per",
+          "start": 5.944,
+          "end": 6.084
+        },
+        {
+          "text": "kilometer.",
+          "start": 6.13,
+          "end": 6.873
+        }
+      ]
+    },
+    {
+      "text": "That puts you in the top 3 percent of all runners.",
+      "file": "narration/sam/rank.mp3",
+      "duration": 2.554,
+      "words": [
+        {
+          "text": "That",
+          "start": 0,
+          "end": 0.209
+        },
+        {
+          "text": "puts",
+          "start": 0.267,
+          "end": 0.464
+        },
+        {
+          "text": "you",
+          "start": 0.499,
+          "end": 0.58
+        },
+        {
+          "text": "in",
+          "start": 0.627,
+          "end": 0.673
+        },
+        {
+          "text": "the",
+          "start": 0.708,
+          "end": 0.778
+        },
+        {
+          "text": "top",
+          "start": 0.813,
+          "end": 1.033
+        },
+        {
+          "text": "3",
+          "start": 1.126,
+          "end": 1.242
+        },
+        {
+          "text": "percent",
+          "start": 1.335,
+          "end": 1.602
+        },
+        {
+          "text": "of",
+          "start": 1.637,
+          "end": 1.683
+        },
+        {
+          "text": "all",
+          "start": 1.73,
+          "end": 1.834
+        },
+        {
+          "text": "runners.",
+          "start": 1.892,
+          "end": 2.554
+        }
+      ]
+    },
+    {
+      "text": "See you in 2027, Sam!",
+      "file": "narration/sam/outro.mp3",
+      "duration": 1.997,
+      "words": [
+        {
+          "text": "See",
+          "start": 0,
+          "end": 0.221
+        },
+        {
+          "text": "you",
+          "start": 0.255,
+          "end": 0.337
+        },
+        {
+          "text": "in",
+          "start": 0.383,
+          "end": 0.453
+        },
+        {
+          "text": "2027,",
+          "start": 0.522,
+          "end": 1.382
+        },
+        {
+          "text": "Sam!",
+          "start": 1.416,
+          "end": 1.997
+        }
+      ]
+    }
+  ]
+}

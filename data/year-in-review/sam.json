@@ -1,0 +1,15 @@
+{
+  "name": "Sam",
+  "year": 2026,
+  "totalKm": 1532,
+  "runs": 172,
+  "hours": 141,
+  "monthlyKm": [98, 105, 112, 120, 131, 140, 152, 186, 140, 128, 120, 100],
+  "longestRunKm": 30.5,
+  "fastestPace": "4:45",
+  "topPercent": 3,
+  "accent": "#B388FF",
+  "music": "audioera-sport-promo-motivational-637705.mp3",
+  "musicStart": 0,
+  "narrate": true
+}

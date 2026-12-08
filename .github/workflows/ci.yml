@@ -1,7 +1,9 @@
+# Checks run locally before every push (scripts/verify.sh + .githooks/pre-push).
+# This workflow runs the same checks on GitHub, only when triggered by hand (Actions > CI > Run workflow).
 name: CI
-on: [push, pull_request]
+on: workflow_dispatch
 jobs:
-  typecheck:
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -11,3 +13,5 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run format:check

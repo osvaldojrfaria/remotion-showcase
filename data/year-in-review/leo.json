@@ -1,3 +1,27 @@
-{"name": "Leo", "year": 2026, "totalKm": 642, "runs": 98, "hours": 64,
- "monthlyKm": [30, 42, 55, 61, 74, 48, 35, 52, 66, 67, 62, 50],
- "longestRunKm": 21.1, "fastestPace": "5:38", "topPercent": 22, "accent": "#FF6B4A"}
+{
+  "name": "Leo",
+  "year": 2026,
+  "totalKm": 642,
+  "runs": 98,
+  "hours": 64,
+  "monthlyKm": [
+    30,
+    42,
+    55,
+    61,
+    74,
+    48,
+    35,
+    52,
+    66,
+    67,
+    62,
+    50
+  ],
+  "longestRunKm": 21.1,
+  "fastestPace": "5:38",
+  "topPercent": 22,
+  "accent": "#FF6B4A",
+  "music": "audiocopper-happy-indie-rock-636610.mp3",
+  "musicStart": 1
+}
