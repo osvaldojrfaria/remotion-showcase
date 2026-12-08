@@ -86,6 +86,23 @@ npm run render -- LaunchSquare data/launch
 
 "Tasquo" is an invented name for this demo, not a real product.
 
+## 4. Code Case Study: a refactoring story in 36 seconds
+
+A 16:9 walkthrough of a real open-source project, [legacy-cpp-modernization](https://github.com/osvaldojrfaria/legacy-cpp-modernization): a C++98 telecom billing job modernized to C++20. Every number on screen comes from that repository's benchmark and tests.
+
+![Case study video: legacy crash, findings, commits, 54x speedup](docs/case-study.gif)
+
+**What it shows**
+
+- Code that types itself, then a crash in a terminal panel (red glow, screen shake)
+- A git log that fills in commit by commit, with real hashes
+- Bars drawn to scale (8.9 s, 10.2 s, 0.17 s) and a speedup counter
+- All text, numbers, commits and colors are props (`data/case-study/legacy-cpp.json`): the same template tells any engineering case study
+
+```bash
+npm run render -- CaseStudy data/case-study
+```
+
 ## Music
 
 Tracks from [Pixabay](https://pixabay.com/music/) under the [Pixabay Content License](https://pixabay.com/service/license-summary/). The license does not allow redistributing the audio files on their own, so they are **not in this repository**: download any track, put it in `public/music/` and set `music` in the JSON. Without `music`, the video renders silent.
@@ -97,6 +114,7 @@ Tracks from [Pixabay](https://pixabay.com/music/) under the [Pixabay Content Lic
 | Priya | Epical Inspiring (#644471) | hot_dope |
 | Sam | Sport Promo Motivational (#637705) | audioera |
 | Tasquo launch | Promo Inspiring Background Music (#637718) | audioera |
+| Code case study | Epical Inspiring (#644471) | hot_dope |
 
 Sam's voice-over: generated with [elevenlabs.io](https://elevenlabs.io) (voice "Liam"). The audio files are not in the repository either; `data/year-in-review/sam.narration.json` keeps the script and the word timings.
 
@@ -126,9 +144,11 @@ src/
   year-in-review/              # demo 1: schema, scenes, composition
   auto-captions/               # demo 2: pagination, caption styles, composition
   launch/                      # demo 3: desktop + mobile app UI, responsive scenes, three compositions
+  case-study/                  # demo 4: editor, terminal, git log, bar chart scenes
 data/year-in-review/           # sample inputs (fictional)
 data/auto-captions/            # style variants + Whisper captions
 data/launch/                   # launch video props
+data/case-study/               # case study props (numbers from the C++ repo)
 scripts/render.mjs             # batch renderer + loudness normalization
 scripts/narrate.mjs            # data -> script -> ElevenLabs voice + word timings
 scripts/transcribe.mjs         # local speech-to-text with whisper.cpp

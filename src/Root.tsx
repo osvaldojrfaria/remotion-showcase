@@ -1,10 +1,13 @@
 import React from 'react';
 import {Composition} from 'remotion';
 import pop from '../data/auto-captions/pop.json';
+import legacyCpp from '../data/case-study/legacy-cpp.json';
 import tasquo from '../data/launch/tasquo.json';
 import maya from '../data/year-in-review/maya.json';
 import {AUTO_CAPTIONS_DURATION, AutoCaptions} from './auto-captions/AutoCaptions';
 import {autoCaptionsSchema} from './auto-captions/schema';
+import {CASE_STUDY_DURATION, CaseStudy} from './case-study/CaseStudy';
+import {caseStudySchema} from './case-study/schema';
 import {LAUNCH_DURATION, Launch} from './launch/Launch';
 import {launchSchema} from './launch/schema';
 import {YearInReview, totalDuration} from './year-in-review/YearInReview';
@@ -55,5 +58,16 @@ export const RemotionRoot: React.FC = () => (
         height={height}
       />
     ))}
+    {/* Demo 4: a code case study told in 36 seconds, all text from JSON */}
+    <Composition
+      id="CaseStudy"
+      component={CaseStudy}
+      schema={caseStudySchema}
+      defaultProps={legacyCpp}
+      durationInFrames={CASE_STUDY_DURATION}
+      fps={30}
+      width={1920}
+      height={1080}
+    />
   </>
 );

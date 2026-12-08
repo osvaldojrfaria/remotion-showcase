@@ -1,0 +1,60 @@
+{
+  "kicker": "Case study · C++",
+  "title": "Legacy C++98 → modern C++20",
+  "subtitle": "A telecom billing job that runs every night, modernized step by step.",
+  "accent": "#4F8CFF",
+  "problem": {
+    "headline": "A valid 15-digit number crashes the nightly run.",
+    "code": [
+      "char e164[NUM_LEN];        // NUM_LEN is 16",
+      "to_e164(c.caller, e164);",
+      "",
+      "void to_e164(const char *digits, char *out) {",
+      "    out[0] = '+';",
+      "    strcpy(out + 1, digits);  // 17 bytes",
+      "}"
+    ],
+    "error": "*** buffer overflow detected ***: terminated"
+  },
+  "findings": {
+    "headline": "Measure first. Change later.",
+    "items": [
+      {"value": "3", "label": "memory bugs found by sanitizers"},
+      {"value": "6 of 8", "label": "bad records billed, not rejected"},
+      {"value": "0", "label": "tests"}
+    ]
+  },
+  "commits": {
+    "headline": "Small commits. Each one builds and passes every test.",
+    "list": [
+      {"sha": "48f2604", "message": "Import legacy CDR rater as found (C++98)"},
+      {"sha": "7d1baa5", "message": "Add CMake build and characterization tests"},
+      {"sha": "5b73d4f", "message": "Document legacy defects found by sanitizers"},
+      {"sha": "a0e08d0", "message": "Start modern tree, with differential tests"},
+      {"sha": "3a03741", "message": "std::string and std::vector instead of raw memory"},
+      {"sha": "da489ca", "message": "Split into a library and a thin CLI; unit tests"},
+      {"sha": "45a02db", "message": "Strict parsing with string_view; report rejects"},
+      {"sha": "c7f94c6", "message": "Hash maps, O(L) prefix lookup, partial sort"},
+      {"sha": "afefd06", "message": "clang-tidy, Clang build, local verification"}
+    ]
+  },
+  "speed": {
+    "headline": "Clean code alone was not faster. Better data structures were.",
+    "unit": "s",
+    "bars": [
+      {"label": "Legacy C++98", "value": 8.9},
+      {"label": "Clean C++20, same algorithms", "value": 10.2},
+      {"label": "C++20, new data structures", "value": 0.17}
+    ],
+    "speedup": 54,
+    "note": "200,000 records · byte-identical output"
+  },
+  "checks": {
+    "headline": "Now it is safe to change.",
+    "items": ["34 tests", "Diff-tested against legacy", "ASan + UBSan", "clang-tidy", "-Werror on GCC + Clang"]
+  },
+  "repo": "github.com/osvaldojrfaria/legacy-cpp-modernization",
+  "closing": "The commit history is the deliverable.",
+  "music": "hot_dope-epical-inspiring-644471.mp3",
+  "musicStart": 0
+}
