@@ -9,7 +9,15 @@ One template, one JSON file per person, one video each. The three videos below w
 
 ![Three personalized videos rendered from three JSON files](docs/year-in-review.gif)
 
-Full-quality MP4s: see [Releases](../../releases).
+Full-quality MP4s: [Maya](https://github.com/osvaldojrfaria/remotion-showcase/releases/download/v1.2.0/YearInReview-maya.mp4) · [Leo](https://github.com/osvaldojrfaria/remotion-showcase/releases/download/v1.2.0/YearInReview-leo.mp4) · [Priya](https://github.com/osvaldojrfaria/remotion-showcase/releases/download/v1.2.0/YearInReview-priya.mp4) · [Sam, with voice-over](https://github.com/osvaldojrfaria/remotion-showcase/releases/download/v1.2.0/YearInReview-sam.mp4)
+
+### With a personalized voice-over
+
+Same template, fourth JSON file, plus `"narrate": true`. The script is written from Sam's numbers, spoken by an ElevenLabs voice, and each scene stretches to fit its line while the captions follow the voice word by word.
+
+<a href="https://github.com/osvaldojrfaria/remotion-showcase/releases/download/v1.2.0/YearInReview-sam.mp4"><img src="docs/sam-narrated.gif" width="320" alt="Sam's video: captions light up word by word as the voice-over speaks"></a>
+
+**The GIF has no sound:** [download the MP4 with the voice-over](https://github.com/osvaldojrfaria/remotion-showcase/releases/download/v1.2.0/YearInReview-sam.mp4) (28 s, 22 MB).
 
 **What it shows**
 
@@ -17,7 +25,7 @@ Full-quality MP4s: see [Releases](../../releases).
 - **Audio-reactive visuals**: the soundtrack is analyzed with `@remotion/media-utils`, and the background glow, outlines and numbers pulse with the bass
 - Motion design in code: kinetic type with blur, a self-drawing route, shine sweeps, confetti bursts, film grain and a slow camera push-in
 - Music cut per video (`musicStart`) so a track's peak can land on a key scene, then normalized to -14 LUFS with FFmpeg
-- **Personalized voice-over** (Sam's video): the script is written from the data, voiced with the ElevenLabs API, and each scene stretches to fit its line. Karaoke-style captions follow the voice word by word, and the music ducks under it
+- **Personalized voice-over** (`scripts/narrate.mjs`): data → script → ElevenLabs API → word timings that drive scene length, karaoke captions and music ducking
 - Props validated with a [zod](https://zod.dev/) schema, so every field is editable in Remotion Studio
 - Batch rendering from a folder of JSON files with `@remotion/renderer`
 - Scene transitions with `@remotion/transitions`, Google Fonts via `@remotion/google-fonts`
